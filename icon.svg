@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" role="img" aria-label="日语道场">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#232326"/>
+      <stop offset="1" stop-color="#0d0d0f"/>
+    </linearGradient>
+    <clipPath id="squircle">
+      <rect width="192" height="192" rx="44" ry="44"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#squircle)">
+    <rect width="192" height="192" fill="url(#bg)"/>
+    <!-- 日の丸：一点朱色，定住视线 -->
+    <circle cx="96" cy="57" r="23" fill="#DE4639"/>
+    <!-- 鳥居：笠木（两端上翘） -->
+    <path d="M30 74 Q96 90 162 74 L162 85 Q96 101 30 85 Z" fill="#F6EFE2"/>
+    <!-- 島木 -->
+    <rect x="44" y="94" width="104" height="11" rx="3" fill="#F6EFE2"/>
+    <!-- 貫 -->
+    <rect x="50" y="118" width="92" height="10" rx="3" fill="#F6EFE2"/>
+    <!-- 二本の柱 -->
+    <rect x="54" y="92" width="15" height="72" rx="4" fill="#F6EFE2"/>
+    <rect x="123" y="92" width="15" height="72" rx="4" fill="#F6EFE2"/>
+  </g>
+</svg>

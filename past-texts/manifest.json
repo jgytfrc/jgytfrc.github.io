@@ -1,0 +1,400 @@
+[
+ {
+  "id": "2010.07",
+  "year": 2010,
+  "month": 7,
+  "types": [
+   "answer",
+   "exam",
+   "listen-script",
+   "listen-cn",
+   "read-cn"
+  ],
+  "audio": true
+ },
+ {
+  "id": "2010.12",
+  "year": 2010,
+  "month": 12,
+  "types": [
+   "answer",
+   "exam",
+   "listen-script",
+   "listen-cn",
+   "read-cn"
+  ],
+  "audio": true
+ },
+ {
+  "id": "2011.07",
+  "year": 2011,
+  "month": 7,
+  "types": [
+   "answer",
+   "exam",
+   "listen-script",
+   "listen-cn",
+   "read-cn"
+  ],
+  "audio": false
+ },
+ {
+  "id": "2011.12",
+  "year": 2011,
+  "month": 12,
+  "types": [
+   "answer",
+   "exam",
+   "listen-script",
+   "listen-cn",
+   "read-cn"
+  ],
+  "audio": true
+ },
+ {
+  "id": "2012.07",
+  "year": 2012,
+  "month": 7,
+  "types": [
+   "answer",
+   "exam",
+   "listen-script",
+   "listen-cn",
+   "read-cn"
+  ],
+  "audio": true
+ },
+ {
+  "id": "2012.12",
+  "year": 2012,
+  "month": 12,
+  "types": [
+   "answer",
+   "exam",
+   "listen-script",
+   "listen-cn",
+   "read-cn"
+  ],
+  "audio": true
+ },
+ {
+  "id": "2013.07",
+  "year": 2013,
+  "month": 7,
+  "types": [
+   "answer",
+   "exam",
+   "listen-script",
+   "listen-cn",
+   "read-cn"
+  ],
+  "audio": true
+ },
+ {
+  "id": "2013.12",
+  "year": 2013,
+  "month": 12,
+  "types": [
+   "answer",
+   "exam",
+   "listen-script",
+   "listen-cn",
+   "read-cn"
+  ],
+  "audio": true
+ },
+ {
+  "id": "2014.07",
+  "year": 2014,
+  "month": 7,
+  "types": [
+   "answer",
+   "exam",
+   "listen-script",
+   "listen-cn",
+   "read-cn"
+  ],
+  "audio": true
+ },
+ {
+  "id": "2014.12",
+  "year": 2014,
+  "month": 12,
+  "types": [
+   "answer",
+   "exam",
+   "listen-script",
+   "listen-cn",
+   "read-cn"
+  ],
+  "audio": true
+ },
+ {
+  "id": "2015.07",
+  "year": 2015,
+  "month": 7,
+  "types": [
+   "answer",
+   "exam",
+   "listen-script",
+   "listen-cn",
+   "read-cn"
+  ],
+  "audio": true
+ },
+ {
+  "id": "2015.12",
+  "year": 2015,
+  "month": 12,
+  "types": [
+   "answer",
+   "exam",
+   "listen-script"
+  ],
+  "audio": true
+ },
+ {
+  "id": "2016.07",
+  "year": 2016,
+  "month": 7,
+  "types": [
+   "answer",
+   "exam",
+   "listen-script"
+  ],
+  "audio": true
+ },
+ {
+  "id": "2016.12",
+  "year": 2016,
+  "month": 12,
+  "types": [
+   "answer",
+   "exam",
+   "listen-script",
+   "read-cn"
+  ],
+  "audio": true
+ },
+ {
+  "id": "2017.07",
+  "year": 2017,
+  "month": 7,
+  "types": [
+   "answer",
+   "exam",
+   "listen-script"
+  ],
+  "audio": true
+ },
+ {
+  "id": "2017.12",
+  "year": 2017,
+  "month": 12,
+  "types": [
+   "answer",
+   "exam",
+   "listen-script",
+   "listen-cn"
+  ],
+  "audio": true
+ },
+ {
+  "id": "2018.07",
+  "year": 2018,
+  "month": 7,
+  "types": [
+   "answer",
+   "exam",
+   "listen-script",
+   "listen-cn",
+   "read-cn"
+  ],
+  "audio": true
+ },
+ {
+  "id": "2018.12",
+  "year": 2018,
+  "month": 12,
+  "types": [
+   "answer",
+   "exam",
+   "listen-script",
+   "listen-cn",
+   "read-cn"
+  ],
+  "audio": true
+ },
+ {
+  "id": "2019.07",
+  "year": 2019,
+  "month": 7,
+  "types": [
+   "answer",
+   "exam",
+   "listen-script",
+   "listen-cn",
+   "read-cn"
+  ],
+  "audio": true
+ },
+ {
+  "id": "2019.12",
+  "year": 2019,
+  "month": 12,
+  "types": [
+   "answer",
+   "exam",
+   "listen-script",
+   "listen-cn"
+  ],
+  "audio": true
+ },
+ {
+  "id": "2020.12",
+  "year": 2020,
+  "month": 12,
+  "types": [
+   "answer",
+   "exam",
+   "listen-script",
+   "listen-cn",
+   "read-cn"
+  ],
+  "audio": true
+ },
+ {
+  "id": "2021.07",
+  "year": 2021,
+  "month": 7,
+  "types": [
+   "answer",
+   "exam",
+   "listen-script",
+   "listen-cn",
+   "read-cn"
+  ],
+  "audio": true
+ },
+ {
+  "id": "2021.12",
+  "year": 2021,
+  "month": 12,
+  "types": [
+   "answer",
+   "exam",
+   "listen-script",
+   "listen-cn",
+   "read-cn"
+  ],
+  "audio": true
+ },
+ {
+  "id": "2022.07",
+  "year": 2022,
+  "month": 7,
+  "types": [
+   "answer",
+   "exam",
+   "listen-script",
+   "listen-cn",
+   "read-cn"
+  ],
+  "audio": true
+ },
+ {
+  "id": "2022.12",
+  "year": 2022,
+  "month": 12,
+  "types": [
+   "answer",
+   "exam",
+   "listen-script",
+   "listen-cn",
+   "read-cn"
+  ],
+  "audio": true
+ },
+ {
+  "id": "2023.07",
+  "year": 2023,
+  "month": 7,
+  "types": [
+   "answer",
+   "exam",
+   "listen-cn",
+   "read-cn"
+  ],
+  "audio": true
+ },
+ {
+  "id": "2023.12",
+  "year": 2023,
+  "month": 12,
+  "types": [
+   "answer",
+   "exam",
+   "listen-cn",
+   "read-cn"
+  ],
+  "audio": true
+ },
+ {
+  "id": "2024.07",
+  "year": 2024,
+  "month": 7,
+  "types": [
+   "answer",
+   "exam",
+   "listen-script",
+   "listen-cn",
+   "read-cn"
+  ],
+  "audio": true
+ },
+ {
+  "id": "2024.12",
+  "year": 2024,
+  "month": 12,
+  "types": [
+   "answer",
+   "exam",
+   "listen-cn",
+   "read-cn"
+  ],
+  "audio": true
+ },
+ {
+  "id": "2025.07",
+  "year": 2025,
+  "month": 7,
+  "types": [
+   "answer",
+   "exam",
+   "listen-script",
+   "listen-cn",
+   "read-cn"
+  ],
+  "audio": true
+ },
+ {
+  "id": "2025.12",
+  "year": 2025,
+  "month": 12,
+  "types": [
+   "exam",
+   "listen-script"
+  ],
+  "audio": true
+ },
+ {
+  "id": "2026.07",
+  "year": 2026,
+  "month": 7,
+  "types": [
+   "answer",
+   "exam"
+  ],
+  "audio": true
+ }
+]
